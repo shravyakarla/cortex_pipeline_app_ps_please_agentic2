@@ -1,0 +1,280 @@
+/* Global styles */
+body {
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif;
+    color: #333;
+}
+
+.stApp {
+    background-color: #F0F2F6; /* Lighter, cleaner background */
+    color: #212529;
+}
+
+.main {
+    background: #F0F2F6;
+    padding-top: 2rem;
+}
+
+h1, h2, h3, h4, h5, h6, p, .st-emotion-cache-1r651z9 p {
+    color: #212529;
+}
+
+/* Sidebar styles */
+.css-1c7y3sd, .css-1y4db7x, [data-testid="stSidebarContent"] {
+    background-color:white; /* Darker sidebar for contrast */
+}
+
+/* Sidebar header */
+[data-testid="stSidebarContent"] h2 {
+    color: black;
+}
+
+/* Sidebar label color */
+[data-testid="stSidebarContent"] .stTextInput label,
+[data-testid="stSidebarContent"] .stMultiSelect label {
+    color: black; /* Lighter color for sidebar labels */
+}
+
+/* Sidebar input text color */
+[data-testid="stSidebarContent"] .stTextInput input,
+[data-testid="stSidebarContent"] .stTextInput textarea {
+    color: #495057 !important;
+    background-color: #495057 !important;
+    border: 1px solid #6c757d !important;
+}
+
+.stMultiSelect div[data-baseweb="input"] {
+    background-color: #495057 !important;
+    border: 1px solid #6c757d !important;
+}
+
+/* Tabs styling */
+.stTabs [data-baseweb="tab-list"] button [data-testid="stMarkdownContainer"] p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #495057;
+}
+.stTabs [data-baseweb="tab-list"] button {
+    background-color: #E2E6EA;
+    border-radius: 8px 8px 0 0;
+    margin: 0 4px;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease-in-out;
+}
+.stTabs [data-baseweb="tab-list"] button:hover {
+    background-color: #CFD7DF;
+    border-color: #007BFF;
+}
+.stTabs [data-baseweb="tab-list"] button[aria-selected="true"] {
+    border-bottom: 4px solid #007BFF;
+    color: #007BFF;
+    background-color: #F0F2F6;
+    box-shadow: none;
+}
+
+/* Button styles */
+.stButton>button {
+    background-color: #007BFF;
+    color: white;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 10px 24px;
+    border: none;
+    box-shadow: 0 4px #0056b3;
+    transition: all 0.2s ease-in-out;
+    font-size: 1.1rem;
+}
+.stButton>button:hover {
+    background-color: #0056b3;
+    box-shadow: 0 2px #0056b3;
+    transform: translateY(2px);
+}
+.stButton>button:active {
+    background-color: #004085;
+}
+
+/* Multiselect styling - applying the accent color */
+.stMultiSelect [data-baseweb="tag"] {
+    background-color: #007BFF !important;
+    color: white !important;
+    font-weight: bold;
+}
+.stMultiSelect [data-baseweb="tag"] span {
+    color: white !important;
+}
+
+/* Input labels (main body) */
+.stTextArea label, .stTextInput label, .stMultiSelect label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #343A40;
+}
+
+/* Code block styling */
+.stCodeBlock {
+    background-color: #2D3A47;
+    color: #EBEBEB;
+    border: 1px solid #4D5E6F;
+    border-radius: 8px;
+    padding: 1rem;
+    font-family: 'Fira Code', 'Courier New', monospace;
+    font-size: 0.95rem;
+}
+
+/* Dataframe styling */
+.stDataFrame {
+    color: #212529;
+    border: 1px solid #CED4DA;
+    border-radius: 8px;
+}
+
+/* Card-like containers */
+.st-emotion-cache-1ky2j6w, .st-emotion-cache-1t2q2a, [data-testid="stText"] {
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+    margin-bottom: 20px;
+}
+.st-emotion-cache-1ky2j6w:hover, .st-emotion-cache-1t2q2a:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Status alerts */
+.stAlert {
+    border-radius: 8px;
+    padding: 1rem;
+    font-weight: 500;
+}
+.stAlert.success {
+    background-color: #d4edda;
+    color: #155724;
+    border-color:black;
+}
+.stAlert.warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border-color: #ffeeba;
+}
+.stAlert.danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+.stAlert.info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border-color: #bee5eb;
+}
+
+/* Multiselect text color fix */
+.stMultiSelect-multiValue {
+  color: #333 !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #e9ecef;
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb {
+    background: #adb5bd;
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #6c757d;
+}
+
+/* Header container */
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+
+/* Logo styling */
+.logo {
+    height: 48px;
+    width: auto;
+}
+
+/* Header title */
+.header-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #007BFF;
+    margin: 0;
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+/* Animated background for text areas */
+div[data-testid="stTextArea"] textarea {
+    background: linear-gradient(135deg, #f0f8ff, #e6f7ff, #d0eaff);
+    background-size: 400% 400%;
+    animation: gradientShift 10s ease infinite;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Optional: animate background */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* Animated background for all relevant input components */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Text areas (Objective, Clarifications) */
+div[data-testid="stTextArea"] textarea {
+    background: linear-gradient(135deg, #f0f8ff, #e6f7ff, #d0eaff);
+    background-size: 400% 400%;
+    animation: gradientShift 10s ease infinite;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Text input (Target Table) */
+div[data-testid="stTextInput"] input {
+    background: linear-gradient(135deg, #f0f8ff, #e6f7ff, #d0eaff);
+    background-size: 400% 400%;
+    animation: gradientShift 10s ease infinite;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Multiselect (Source Tables) */
+.stMultiSelect div[data-baseweb="input"] {
+    background: linear-gradient(135deg, #f0f8ff, #e6f7ff, #d0eaff) !important;
+    background-size: 400% 400%;
+    animation: gradientShift 10s ease infinite;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #ced4da !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+

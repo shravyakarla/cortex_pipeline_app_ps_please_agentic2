@@ -1,0 +1,21 @@
+streamlit
+pandas
+python-dotenv
+snowflake-snowpark-python
+autogen
+
+streamlit
+streamlit-modal
+graphviz
+pydot
+
+#1. Generate full ETL SQL based on the target object type.
+#2. Tables / Dim Tables → Prefer CREATE OR REPLACE TABLE AS SELECT. Avoid separate CREATE TABLE and INSERT INTO unless necessary.
+#3. Views → CREATE OR REPLACE VIEW AS SELECT.
+#4. Materialized Views → CREATE OR REPLACE MATERIALIZED VIEW AS SELECT.
+#5. Stages → COPY INTO @stage/path with proper file format.
+#6. Include primary key or surrogate keys if required.
+#7. Include necessary transformations (trim strings, handle nulls, date formatting).
+#8. Avoid simple SELECT statements; generate production-ready SQL.
+#9. Qualify column names with table aliases if needed.
+#10. Output ONLY valid Snowflake SQL.
